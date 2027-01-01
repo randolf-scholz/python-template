@@ -1,8 +1,8 @@
 #!/usr/bin/env just --justfile
 # Requires only `just` and `uv`; all other tools are run through `uvx`.
 set minimum-version := "1.59.0"
-set shell := ["bash", "-euo", "pipefail", "-c"]
 set positional-arguments
+set shell := ["bash", "-euo", "pipefail", "-c"]
 
 prek := "uvx prek"
 pyrefly := "uvx pyrefly"
